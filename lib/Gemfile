@@ -1,0 +1,5 @@
+# software-green-hell-2026 gems (build zvnj-4a1b1e)
+source "https://rubygems.org"
+
+gem "rspec"
+# bjtk-c6f5
